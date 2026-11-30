@@ -1,6 +1,6 @@
 # DC55v24 Dry-Run Status
 
-**อัปเดต:** 2026-11-30 08:03 UTC
+**อัปเดต:** 2026-11-30 21:30 UTC
 
 ## ภาพรวม
 | ตัวชี้วัด | ค่า |
@@ -8,12 +8,13 @@
 | Closed trades | 95 |
 | Total P&L | -1654.76 USDT |
 | Win Rate (recent) | 30.0% |
-| Open positions | 1 / 6 |
+| Open positions | 2 / 6 |
 
-## Open Positions (1)
+## Open Positions (2)
 | Pair | Side | Opened | Entry Price |
 |------|------|--------|-------------|
 | GRT/USDT:USDT | SHORT | 2026-11-08 14:58 | 0.018570 |
+| TRX/USDT:USDT | SHORT | 2026-11-30 21:07 | 0.294800 |
 
 ## Closed Trades ล่าสุด (20 รายการ)
 | Pair | Side | P&L% | P&L USDT | Exit |
