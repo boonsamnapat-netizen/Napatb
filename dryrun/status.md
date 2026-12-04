@@ -1,24 +1,29 @@
 # DC55v24 Dry-Run Status
 
-**อัปเดต:** 2026-12-04 13:44 UTC
+**อัปเดต:** 2026-12-04 23:30 UTC
 
 ## ภาพรวม
 | ตัวชี้วัด | ค่า |
 |---|---|
-| Closed trades | 95 |
-| Total P&L | -1654.76 USDT |
+| Closed trades | 96 |
+| Total P&L | -1694.06 USDT |
 | Win Rate (recent) | 30.0% |
-| Open positions | 2 / 6 |
+| Open positions | 6 / 6 |
 
-## Open Positions (2)
+## Open Positions (6)
 | Pair | Side | Opened | Entry Price |
 |------|------|--------|-------------|
 | GRT/USDT:USDT | SHORT | 2026-11-08 14:58 | 0.018570 |
 | TRX/USDT:USDT | SHORT | 2026-11-30 21:07 | 0.294800 |
+| BTC/USDT:USDT | SHORT | 2026-12-04 23:07 | 43004.900000 |
+| DOGE/USDT:USDT | SHORT | 2026-12-04 23:07 | 0.045110 |
+| SOL/USDT:USDT | SHORT | 2026-12-04 23:07 | 55.060000 |
+| BNB/USDT:USDT | SHORT | 2026-12-04 23:17 | 428.580000 |
 
 ## Closed Trades ล่าสุด (20 รายการ)
 | Pair | Side | P&L% | P&L USDT | Exit |
 |------|------|------|----------|------|
+| ETH/USDT:USDT | SHORT | -6.36% | -39.30 | trailing_stop_loss |
 | ADA/USDT:USDT | SHORT | +17.59% | +194.45 | exit_signal |
 | APE/USDT:USDT | SHORT | +32.55% | +328.47 | exit_signal |
 | DOGE/USDT:USDT | SHORT | +20.11% | +292.73 | exit_signal |
@@ -38,4 +43,3 @@
 | XRP/USDT:USDT | SHORT | -3.29% | -52.56 | exit_signal |
 | PEPE/USDT:USDT | LONG | -2.55% | -22.17 | exit_signal |
 | MANA/USDT:USDT | SHORT | -3.88% | -41.57 | trailing_stop_loss |
-| DOT/USDT:USDT | SHORT | -4.62% | -38.74 | trailing_stop_loss |
