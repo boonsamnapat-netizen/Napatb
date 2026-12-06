@@ -1,28 +1,29 @@
 # DC55v24 Dry-Run Status
 
-**อัปเดต:** 2026-12-06 07:22 UTC
+**อัปเดต:** 2026-12-06 17:21 UTC
 
 ## ภาพรวม
 | ตัวชี้วัด | ค่า |
 |---|---|
-| Closed trades | 96 |
-| Total P&L | -1694.06 USDT |
+| Closed trades | 101 |
+| Total P&L | -1559.06 USDT |
 | Win Rate (recent) | 30.0% |
-| Open positions | 6 / 6 |
+| Open positions | 2 / 6 |
 
-## Open Positions (6)
+## Open Positions (2)
 | Pair | Side | Opened | Entry Price |
 |------|------|--------|-------------|
-| GRT/USDT:USDT | SHORT | 2026-11-08 14:58 | 0.018570 |
 | TRX/USDT:USDT | SHORT | 2026-11-30 21:07 | 0.294800 |
-| BTC/USDT:USDT | SHORT | 2026-12-04 23:07 | 43004.900000 |
-| DOGE/USDT:USDT | SHORT | 2026-12-04 23:07 | 0.045110 |
-| SOL/USDT:USDT | SHORT | 2026-12-04 23:07 | 55.060000 |
-| BNB/USDT:USDT | SHORT | 2026-12-04 23:17 | 428.580000 |
+| PEPE/USDT:USDT | LONG | 2026-12-06 16:58 | 0.000004 |
 
 ## Closed Trades ล่าสุด (20 รายการ)
 | Pair | Side | P&L% | P&L USDT | Exit |
 |------|------|------|----------|------|
+| GRT/USDT:USDT | SHORT | +19.24% | +234.68 | exit_signal |
+| BNB/USDT:USDT | SHORT | -7.58% | -43.82 | trailing_stop_loss |
+| SOL/USDT:USDT | SHORT | -13.29% | -0.51 | trailing_stop_loss |
+| DOGE/USDT:USDT | SHORT | -9.07% | -0.04 | trailing_stop_loss |
+| BTC/USDT:USDT | SHORT | -8.63% | -55.31 | trailing_stop_loss |
 | ETH/USDT:USDT | SHORT | -6.36% | -39.30 | trailing_stop_loss |
 | ADA/USDT:USDT | SHORT | +17.59% | +194.45 | exit_signal |
 | APE/USDT:USDT | SHORT | +32.55% | +328.47 | exit_signal |
@@ -38,8 +39,3 @@
 | AXS/USDT:USDT | SHORT | -0.75% | -8.01 | exit_signal |
 | BCH/USDT:USDT | SHORT | -3.06% | -55.05 | trailing_stop_loss |
 | ADA/USDT:USDT | SHORT | -5.65% | -47.89 | trailing_stop_loss |
-| SAND/USDT:USDT | SHORT | +9.08% | +166.22 | exit_signal |
-| DOGE/USDT:USDT | SHORT | -2.04% | -43.06 | trailing_stop_loss |
-| XRP/USDT:USDT | SHORT | -3.29% | -52.56 | exit_signal |
-| PEPE/USDT:USDT | LONG | -2.55% | -22.17 | exit_signal |
-| MANA/USDT:USDT | SHORT | -3.88% | -41.57 | trailing_stop_loss |
