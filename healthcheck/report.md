@@ -1,6 +1,6 @@
 # DC55v35 Health Check
 
-อัปเดต: 2026-12-08 17:38 UTC
+อัปเดต: 2026-12-09 19:55 UTC
 
 ## ผลรวม: HEALTHY
 
@@ -9,7 +9,7 @@
 | OKX API / Data download | OK |
 | Strategy load (DC55v35) | OK |
 | Signal generation (60 วัน, 10 pairs) | 80 trades |
-| Backtest profit | -9.44% |
+| Backtest profit | -9.88% |
 
 ## วิเคราะห์
 Strategy ทำงานปกติ — generate 80 trades ใน 60 วัน
@@ -19,6 +19,6 @@ Dry-run live อาจยังไม่เจอ breakout — รอ cron ร�
 
 ## หมายเหตุ
 - ตรวจสอบ 10 pairs: BTC ETH SOL AXS LDO APE GRT TRX MANA SAND
-- ช่วงเวลา: 60 วันล่าสุด (timerange 20261208)
+- ช่วงเวลา: 60 วันล่าสุด (timerange 20261209)
 - หาก HEALTHY แต่ live dry-run ไม่มี trade = ปกติ (bot รัน 25 นาที/ครั้ง รอ breakout candle 4H)
 - หาก NO SIGNAL นาน >14 วัน = ควรทบทวน ADX/Vol threshold
