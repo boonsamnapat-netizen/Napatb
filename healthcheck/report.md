@@ -1,6 +1,6 @@
 # DC55v35 Health Check
 
-อัปเดต: 2026-12-09 19:55 UTC
+อัปเดต: 2026-12-10 21:52 UTC
 
 ## ผลรวม: HEALTHY
 
@@ -19,6 +19,6 @@ Dry-run live อาจยังไม่เจอ breakout — รอ cron ร�
 
 ## หมายเหตุ
 - ตรวจสอบ 10 pairs: BTC ETH SOL AXS LDO APE GRT TRX MANA SAND
-- ช่วงเวลา: 60 วันล่าสุด (timerange 20261209)
+- ช่วงเวลา: 60 วันล่าสุด (timerange 20261210)
 - หาก HEALTHY แต่ live dry-run ไม่มี trade = ปกติ (bot รัน 25 นาที/ครั้ง รอ breakout candle 4H)
 - หาก NO SIGNAL นาน >14 วัน = ควรทบทวน ADX/Vol threshold
