@@ -1,24 +1,24 @@
 # DC55v24 Dry-Run Status
 
-**อัปเดต:** 2026-12-13 13:20 UTC
+**อัปเดต:** 2026-12-14 06:40 UTC
 
 ## ภาพรวม
 | ตัวชี้วัด | ค่า |
 |---|---|
-| Closed trades | 104 |
-| Total P&L | -1119.59 USDT |
+| Closed trades | 105 |
+| Total P&L | -1165.99 USDT |
 | Win Rate (recent) | 35.0% |
-| Open positions | 2 / 6 |
+| Open positions | 1 / 6 |
 
-## Open Positions (2)
+## Open Positions (1)
 | Pair | Side | Opened | Entry Price |
 |------|------|--------|-------------|
 | PEPE/USDT:USDT | LONG | 2026-12-06 16:58 | 0.000004 |
-| SOL/USDT:USDT | SHORT | 2026-12-11 08:01 | 56.710000 |
 
 ## Closed Trades ล่าสุด (20 รายการ)
 | Pair | Side | P&L% | P&L USDT | Exit |
 |------|------|------|----------|------|
+| SOL/USDT:USDT | SHORT | -2.66% | -46.39 | trailing_stop_loss |
 | AXS/USDT:USDT | SHORT | -2.29% | -45.71 | trailing_stop_loss |
 | BCH/USDT:USDT | SHORT | -4.00% | -83.96 | trailing_stop_loss |
 | TRX/USDT:USDT | SHORT | +9.85% | +569.14 | exit_signal |
@@ -38,4 +38,3 @@
 | GRT/USDT:USDT | LONG | -7.80% | -93.24 | trailing_stop_loss |
 | SOL/USDT:USDT | LONG | -5.69% | -0.06 | trailing_stop_loss |
 | ETH/USDT:USDT | LONG | -6.81% | -97.93 | trailing_stop_loss |
-| BTC/USDT:USDT | LONG | -4.66% | -110.64 | trailing_stop_loss |
