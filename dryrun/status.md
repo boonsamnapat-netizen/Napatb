@@ -1,6 +1,6 @@
 # DC55v24 Dry-Run Status
 
-**อัปเดต:** 2026-12-16 04:02 UTC
+**อัปเดต:** 2026-12-16 19:12 UTC
 
 ## ภาพรวม
 | ตัวชี้วัด | ค่า |
@@ -8,12 +8,16 @@
 | Closed trades | 106 |
 | Total P&L | -1187.79 USDT |
 | Win Rate (recent) | 35.0% |
-| Open positions | 1 / 6 |
+| Open positions | 5 / 6 |
 
-## Open Positions (1)
+## Open Positions (5)
 | Pair | Side | Opened | Entry Price |
 |------|------|--------|-------------|
 | BTC/USDT:USDT | SHORT | 2026-12-15 05:00 | 44706.800000 |
+| XRP/USDT:USDT | SHORT | 2026-12-16 18:49 | 0.726300 |
+| BCH/USDT:USDT | SHORT | 2026-12-16 18:49 | 175.180000 |
+| SOL/USDT:USDT | SHORT | 2026-12-16 19:00 | 53.980000 |
+| 1INCH/USDT:USDT | SHORT | 2026-12-16 19:00 | 0.044900 |
 
 ## Closed Trades ล่าสุด (20 รายการ)
 | Pair | Side | P&L% | P&L USDT | Exit |
