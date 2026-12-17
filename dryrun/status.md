@@ -1,23 +1,22 @@
 # DC55v24 Dry-Run Status
 
-**อัปเดต:** 2026-12-17 05:53 UTC
+**อัปเดต:** 2026-12-17 15:24 UTC
 
 ## ภาพรวม
 | ตัวชี้วัด | ค่า |
 |---|---|
-| Closed trades | 110 |
-| Total P&L | -1411.58 USDT |
-| Win Rate (recent) | 35.0% |
-| Open positions | 1 / 6 |
+| Closed trades | 111 |
+| Total P&L | -1473.17 USDT |
+| Win Rate (recent) | 30.0% |
+| Open positions | 0 / 6 |
 
-## Open Positions (1)
-| Pair | Side | Opened | Entry Price |
-|------|------|--------|-------------|
-| BTC/USDT:USDT | SHORT | 2026-12-15 05:00 | 44706.800000 |
+## Open Positions (0)
+*ไม่มี open position*
 
 ## Closed Trades ล่าสุด (20 รายการ)
 | Pair | Side | P&L% | P&L USDT | Exit |
 |------|------|------|----------|------|
+| BTC/USDT:USDT | SHORT | -3.08% | -61.59 | exit_signal |
 | 1INCH/USDT:USDT | SHORT | -4.29% | -44.49 | trailing_stop_loss |
 | SOL/USDT:USDT | SHORT | -3.22% | -53.82 | trailing_stop_loss |
 | BCH/USDT:USDT | SHORT | -3.53% | -67.17 | trailing_stop_loss |
@@ -37,4 +36,3 @@
 | APE/USDT:USDT | SHORT | +32.55% | +328.47 | exit_signal |
 | DOGE/USDT:USDT | SHORT | +20.11% | +292.73 | exit_signal |
 | DOT/USDT:USDT | SHORT | +26.29% | +290.23 | exit_signal |
-| XRP/USDT:USDT | SHORT | +10.25% | +118.18 | exit_signal |
