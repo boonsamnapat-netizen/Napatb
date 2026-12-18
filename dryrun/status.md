@@ -1,6 +1,6 @@
 # DC55v24 Dry-Run Status
 
-**อัปเดต:** 2026-12-18 05:18 UTC
+**อัปเดต:** 2026-12-18 15:15 UTC
 
 ## ภาพรวม
 | ตัวชี้วัด | ค่า |
@@ -8,10 +8,12 @@
 | Closed trades | 111 |
 | Total P&L | -1473.17 USDT |
 | Win Rate (recent) | 30.0% |
-| Open positions | 0 / 6 |
+| Open positions | 1 / 6 |
 
-## Open Positions (0)
-*ไม่มี open position*
+## Open Positions (1)
+| Pair | Side | Opened | Entry Price |
+|------|------|--------|-------------|
+| BCH/USDT:USDT | SHORT | 2026-12-18 14:52 | 174.850000 |
 
 ## Closed Trades ล่าสุด (20 รายการ)
 | Pair | Side | P&L% | P&L USDT | Exit |
