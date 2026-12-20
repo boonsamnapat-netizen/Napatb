@@ -1,113 +1,113 @@
 === DC55v35 backtest tail (last 80 lines) ===
-│           │        exit_signal │     16 │          6.1 │        1473.286 │        14.73 │ 4 days, 10:49:00 │   10     0     6  62.5 │
-│           │ trailing_stop_loss │     67 │        -2.48 │       -2765.882 │       -27.66 │          7:47:00 │    0     0    67     0 │
-│     TOTAL │                    │     83 │        -0.82 │       -1292.596 │       -12.93 │   1 day, 2:52:00 │   10     0    73  12.0 │
-└───────────┴────────────────────┴────────┴──────────────┴─────────────────┴──────────────┴──────────────────┴────────────────────────┘
+│           │        exit_signal │     16 │         5.76 │        1449.618 │         14.5 │ 4 days, 9:04:00 │   10     0     6  62.5 │
+│           │ trailing_stop_loss │     63 │        -2.46 │       -2587.667 │       -25.88 │         7:36:00 │    0     0    63     0 │
+│     TOTAL │                    │     79 │         -0.8 │       -1138.050 │       -11.38 │  1 day, 3:21:00 │   10     0    69  12.7 │
+└───────────┴────────────────────┴────────┴──────────────┴─────────────────┴──────────────┴─────────────────┴────────────────────────┘
                                    SUMMARY METRICS                                    
 ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
 ┃ Metric                                 ┃ Value                                     ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
-│ Backtesting from                       │ 2026-10-20 00:00:00                       │
-│ Backtesting to                         │ 2026-12-19 00:00:00                       │
+│ Backtesting from                       │ 2026-10-21 00:00:00                       │
+│ Backtesting to                         │ 2026-12-20 00:00:00                       │
 │ Trading Mode                           │ Isolated Futures                          │
 │ Max open trades                        │ 6                                         │
 │                                        │                                           │
-│ Total/Daily Avg Trades                 │ 83 / 1.38                                 │
+│ Total/Daily Avg Trades                 │ 79 / 1.32                                 │
 │ Starting balance                       │ 10000 USDT                                │
-│ Final balance                          │ 8707.404 USDT                             │
-│ Absolute profit                        │ -1292.596 USDT                            │
-│ Total profit %                         │ -12.93%                                   │
-│ CAGR %                                 │ -56.92%                                   │
-│ Sharpe (closed trades)                 │ -4.85                                     │
-│ Sortino (closed trades)                │ -24.12                                    │
-│ Calmar (closed trades)                 │ -24.82                                    │
-│ SQN                                    │ -1.66                                     │
-│ Profit factor                          │ 0.55                                      │
-│ Expectancy (Ratio)                     │ -15.57 (-0.39)                            │
-│ Avg. daily profit                      │ -21.543 USDT                              │
-│ Avg. stake amount                      │ 1974.907 USDT                             │
-│ Market change                          │ -41.96%                                   │
-│ Total trade volume                     │ 326922.127 USDT                           │
+│ Final balance                          │ 8861.95 USDT                              │
+│ Absolute profit                        │ -1138.05 USDT                             │
+│ Total profit %                         │ -11.38%                                   │
+│ CAGR %                                 │ -52.05%                                   │
+│ Sharpe (closed trades)                 │ -4.12                                     │
+│ Sortino (closed trades)                │ -20.52                                    │
+│ Calmar (closed trades)                 │ -24.90                                    │
+│ SQN                                    │ -1.45                                     │
+│ Profit factor                          │ 0.58                                      │
+│ Expectancy (Ratio)                     │ -14.41 (-0.37)                            │
+│ Avg. daily profit                      │ -18.967 USDT                              │
+│ Avg. stake amount                      │ 1985.346 USDT                             │
+│ Market change                          │ -42.42%                                   │
+│ Total trade volume                     │ 313035.533 USDT                           │
 │                                        │                                           │
-│ Long / Short trades                    │ 26 / 57                                   │
-│ Long / Short profit %                  │ -11.24% / -1.68%                          │
-│ Long / Short profit USDT               │ -1124.483 / -168.112                      │
+│ Long / Short trades                    │ 22 / 57                                   │
+│ Long / Short profit %                  │ -9.04% / -2.34%                           │
+│ Long / Short profit USDT               │ -904.400 / -233.650                       │
 │                                        │                                           │
-│ Best Pair                              │ TRX/USDT:USDT 4.47%                       │
-│ Worst Pair                             │ ETH/USDT:USDT -3.99%                      │
+│ Best Pair                              │ TRX/USDT:USDT 4.58%                       │
+│ Worst Pair                             │ ETH/USDT:USDT -3.59%                      │
 │ Best trade                             │ APE/USDT:USDT 28.99%                      │
 │ Worst trade                            │ APE/USDT:USDT -7.80%                      │
-│ Best day                               │ 647.876 USDT                              │
-│ Worst day                              │ -215.739 USDT                             │
-│ Days win/draw/lose                     │ 5 / 26 / 28                               │
-│ Min/Max/Avg. Duration Winners          │ 3d 09:00 / 9d 11:00 / 5d 14:48            │
-│ Min/Max/Avg. Duration Losers           │ 0d 00:00 / 3d 00:00 / 0d 12:05            │
-│ Max Consecutive Wins / Loss            │ 4 / 23                                    │
-│ Rejected Entry signals                 │ 20                                        │
+│ Best day                               │ 664.01 USDT                               │
+│ Worst day                              │ -212.125 USDT                             │
+│ Days win/draw/lose                     │ 5 / 25 / 28                               │
+│ Min/Max/Avg. Duration Winners          │ 3d 09:00 / 9d 11:00 / 5d 12:00            │
+│ Min/Max/Avg. Duration Losers           │ 0d 00:00 / 3d 00:00 / 0d 12:10            │
+│ Max Consecutive Wins / Loss            │ 4 / 24                                    │
+│ Rejected Entry signals                 │ 18                                        │
 │ Entry/Exit Timeouts                    │ 0 / 0                                     │
 │                                        │                                           │
-│ Min/Max balance (closed trades)        │ 8341.621 USDT / 9943.853 USDT             │
-│ Max % of account underwater            │ 16.58%                                    │
-│ Absolute drawdown                      │ 1658.379 USDT (16.58%)                    │
-│ Drawdown duration                      │ 46 days 21:00:00                          │
+│ Min/Max balance (closed trades)        │ 8544.45 USDT / 9999.981 USDT              │
+│ Max % of account underwater            │ 14.56%                                    │
+│ Absolute drawdown                      │ 1455.55 USDT (14.56%)                     │
+│ Drawdown duration                      │ 45 days 13:00:00                          │
 │ Profit at drawdown start               │ 0 USDT                                    │
-│ Profit at drawdown end                 │ -1658.379 USDT                            │
-│ Drawdown start                         │ 2026-10-20 15:00:00                       │
+│ Profit at drawdown end                 │ -1455.55 USDT                             │
+│ Drawdown start                         │ 2026-10-21 23:00:00                       │
 │ Drawdown end                           │ 2026-12-06 12:00:00                       │
 │                                        │                                           │
 │ Wallet based Metrics                   │                                           │
-│ Min/Max balance (wallet balance)       │ 8341.621 USDT / 10000 USDT                │
-│ Min/Max balance dates (wallet balance) │ 2026-12-06 13:00:00 / 2026-10-20 01:00:00 │
-│ Max % of account underwater (balance)  │ 16.58%                                    │
-│ Absolute drawdown (wallet balance)     │ 1658.379 USDT (16.58%)                    │
-│ Drawdown duration                      │ 47 days 12:00:00                          │
+│ Min/Max balance (wallet balance)       │ 8544.45 USDT / 10000 USDT                 │
+│ Min/Max balance dates (wallet balance) │ 2026-12-06 13:00:00 / 2026-10-21 01:00:00 │
+│ Max % of account underwater (balance)  │ 14.56%                                    │
+│ Absolute drawdown (wallet balance)     │ 1455.55 USDT (14.56%)                     │
+│ Drawdown duration                      │ 46 days 12:00:00                          │
 │ Profit at drawdown start               │ 0 USDT                                    │
-│ Profit at drawdown end                 │ -1658.379 USDT                            │
-│ Drawdown start                         │ 2026-10-20 01:00:00                       │
+│ Profit at drawdown end                 │ -1455.55 USDT                             │
+│ Drawdown start                         │ 2026-10-21 01:00:00                       │
 │ Drawdown end                           │ 2026-12-06 13:00:00                       │
-│ Sharpe (daily wallet balance)          │ -2.64                                     │
-│ Sortino (daily wallet balance)         │ -5.95                                     │
-│ Calmar (daily wallet balance)          │ -25.24                                    │
+│ Sharpe (daily wallet balance)          │ -2.79                                     │
+│ Sortino (daily wallet balance)         │ -6.28                                     │
+│ Calmar (daily wallet balance)          │ -25.32                                    │
 └────────────────────────────────────────┴───────────────────────────────────────────┘
 
-Backtested 2026-10-20 00:00:00 -> 2026-12-19 00:00:00 | Max open trades : 6
-                                                           STRATEGY SUMMARY                                                            
-┏━━━━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━┓
-┃ Strategy ┃ Trades ┃ Avg Profit % ┃ Tot Profit USDT ┃ Tot Profit % ┃   Avg Duration ┃  Win  Draw  Loss  Win% ┃              Drawdown ┃
-┡━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━┩
-│  DC55v35 │     83 │        -0.82 │       -1292.596 │       -12.93 │ 1 day, 2:52:00 │   10     0    73  12.0 │ 1658.379 USDT  16.58% │
-└──────────┴────────┴──────────────┴─────────────────┴──────────────┴────────────────┴────────────────────────┴───────────────────────┘
-2026-12-19 11:27:45,584 - freqtrade.exchange.exchange - DEBUG - Exchange object destroyed, closing async loop
-2026-12-19 11:27:45,584 - freqtrade.exchange.exchange - DEBUG - Closing async ccxt session.
+Backtested 2026-10-21 00:00:00 -> 2026-12-20 00:00:00 | Max open trades : 6
+                                                           STRATEGY SUMMARY                                                           
+┏━━━━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━┓
+┃ Strategy ┃ Trades ┃ Avg Profit % ┃ Tot Profit USDT ┃ Tot Profit % ┃   Avg Duration ┃  Win  Draw  Loss  Win% ┃             Drawdown ┃
+┡━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━┩
+│  DC55v35 │     79 │        -0.80 │       -1138.050 │       -11.38 │ 1 day, 3:21:00 │   10     0    69  12.7 │ 1455.55 USDT  14.56% │
+└──────────┴────────┴──────────────┴─────────────────┴──────────────┴────────────────┴────────────────────────┴──────────────────────┘
+2026-12-20 11:35:26,608 - freqtrade.exchange.exchange - DEBUG - Exchange object destroyed, closing async loop
+2026-12-20 11:35:26,609 - freqtrade.exchange.exchange - DEBUG - Closing async ccxt session.
 
 === trade/profit lines ===
 ┃ Enter Tag ┃ Entries ┃ Avg Profit % ┃ Tot Profit USDT ┃ Tot Profit % ┃   Avg Duration ┃  Win  Draw  Loss  Win% ┃
-│     TOTAL │      83 │        -0.82 │       -1292.596 │       -12.93 │ 1 day, 2:52:00 │   10     0    73  12.0 │
-┃        Exit Reason ┃ Exits ┃ Avg Profit % ┃ Tot Profit USDT ┃ Tot Profit % ┃     Avg Duration ┃  Win  Draw  Loss  Win% ┃
-│              TOTAL │    83 │        -0.82 │       -1292.596 │       -12.93 │   1 day, 2:52:00 │   10     0    73  12.0 │
-┃ Enter Tag ┃        Exit Reason ┃ Trades ┃ Avg Profit % ┃ Tot Profit USDT ┃ Tot Profit % ┃     Avg Duration ┃  Win  Draw  Loss  Win% ┃
-│     TOTAL │                    │     83 │        -0.82 │       -1292.596 │       -12.93 │   1 day, 2:52:00 │   10     0    73  12.0 │
+│     TOTAL │      79 │         -0.8 │       -1138.050 │       -11.38 │ 1 day, 3:21:00 │   10     0    69  12.7 │
+┃        Exit Reason ┃ Exits ┃ Avg Profit % ┃ Tot Profit USDT ┃ Tot Profit % ┃    Avg Duration ┃  Win  Draw  Loss  Win% ┃
+│              TOTAL │    79 │         -0.8 │       -1138.050 │       -11.38 │  1 day, 3:21:00 │   10     0    69  12.7 │
+┃ Enter Tag ┃        Exit Reason ┃ Trades ┃ Avg Profit % ┃ Tot Profit USDT ┃ Tot Profit % ┃    Avg Duration ┃  Win  Draw  Loss  Win% ┃
+│     TOTAL │                    │     79 │         -0.8 │       -1138.050 │       -11.38 │  1 day, 3:21:00 │   10     0    69  12.7 │
 │ Max open trades                        │ 6                                         │
-│ Total/Daily Avg Trades                 │ 83 / 1.38                                 │
-│ Absolute profit                        │ -1292.596 USDT                            │
-│ Total profit %                         │ -12.93%                                   │
-│ Sharpe (closed trades)                 │ -4.85                                     │
-│ Sortino (closed trades)                │ -24.12                                    │
-│ Calmar (closed trades)                 │ -24.82                                    │
-│ Profit factor                          │ 0.55                                      │
-│ Avg. daily profit                      │ -21.543 USDT                              │
-│ Total trade volume                     │ 326922.127 USDT                           │
-│ Long / Short trades                    │ 26 / 57                                   │
-│ Long / Short profit %                  │ -11.24% / -1.68%                          │
-│ Long / Short profit USDT               │ -1124.483 / -168.112                      │
+│ Total/Daily Avg Trades                 │ 79 / 1.32                                 │
+│ Absolute profit                        │ -1138.05 USDT                             │
+│ Total profit %                         │ -11.38%                                   │
+│ Sharpe (closed trades)                 │ -4.12                                     │
+│ Sortino (closed trades)                │ -20.52                                    │
+│ Calmar (closed trades)                 │ -24.90                                    │
+│ Profit factor                          │ 0.58                                      │
+│ Avg. daily profit                      │ -18.967 USDT                              │
+│ Total trade volume                     │ 313035.533 USDT                           │
+│ Long / Short trades                    │ 22 / 57                                   │
+│ Long / Short profit %                  │ -9.04% / -2.34%                           │
+│ Long / Short profit USDT               │ -904.400 / -233.650                       │
 │ Best trade                             │ APE/USDT:USDT 28.99%                      │
 │ Worst trade                            │ APE/USDT:USDT -7.80%                      │
-│ Min/Max balance (closed trades)        │ 8341.621 USDT / 9943.853 USDT             │
+│ Min/Max balance (closed trades)        │ 8544.45 USDT / 9999.981 USDT              │
 │ Profit at drawdown start               │ 0 USDT                                    │
-│ Profit at drawdown end                 │ -1658.379 USDT                            │
+│ Profit at drawdown end                 │ -1455.55 USDT                             │
 │ Profit at drawdown start               │ 0 USDT                                    │
-│ Profit at drawdown end                 │ -1658.379 USDT                            │
-Backtested 2026-10-20 00:00:00 -> 2026-12-19 00:00:00 | Max open trades : 6
-┃ Strategy ┃ Trades ┃ Avg Profit % ┃ Tot Profit USDT ┃ Tot Profit % ┃   Avg Duration ┃  Win  Draw  Loss  Win% ┃              Drawdown ┃
-2026-12-19 11:27:45,584 - freqtrade.exchange.exchange - DEBUG - Exchange object destroyed, closing async loop
-2026-12-19 11:27:45,584 - freqtrade.exchange.exchange - DEBUG - Closing async ccxt session.
+│ Profit at drawdown end                 │ -1455.55 USDT                             │
+Backtested 2026-10-21 00:00:00 -> 2026-12-20 00:00:00 | Max open trades : 6
+┃ Strategy ┃ Trades ┃ Avg Profit % ┃ Tot Profit USDT ┃ Tot Profit % ┃   Avg Duration ┃  Win  Draw  Loss  Win% ┃             Drawdown ┃
+2026-12-20 11:35:26,608 - freqtrade.exchange.exchange - DEBUG - Exchange object destroyed, closing async loop
+2026-12-20 11:35:26,609 - freqtrade.exchange.exchange - DEBUG - Closing async ccxt session.
