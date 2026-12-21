@@ -1,6 +1,6 @@
 # DC55v24 Dry-Run Status
 
-**อัปเดต:** 2026-12-21 05:24 UTC
+**อัปเดต:** 2026-12-21 18:10 UTC
 
 ## ภาพรวม
 | ตัวชี้วัด | ค่า |
@@ -8,10 +8,13 @@
 | Closed trades | 112 |
 | Total P&L | -1517.77 USDT |
 | Win Rate (recent) | 25.0% |
-| Open positions | 0 / 6 |
+| Open positions | 2 / 6 |
 
-## Open Positions (0)
-*ไม่มี open position*
+## Open Positions (2)
+| Pair | Side | Opened | Entry Price |
+|------|------|--------|-------------|
+| APE/USDT:USDT | SHORT | 2026-12-21 17:48 | 0.048750 |
+| SAND/USDT:USDT | SHORT | 2026-12-21 17:48 | 0.027600 |
 
 ## Closed Trades ล่าสุด (20 รายการ)
 | Pair | Side | P&L% | P&L USDT | Exit |
