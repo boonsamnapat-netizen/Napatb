@@ -1,6 +1,6 @@
 # DC55v24 Dry-Run Status
 
-**อัปเดต:** 2026-12-22 06:43 UTC
+**อัปเดต:** 2026-12-22 16:08 UTC
 
 ## ภาพรวม
 | ตัวชี้วัด | ค่า |
@@ -8,9 +8,9 @@
 | Closed trades | 112 |
 | Total P&L | -1517.77 USDT |
 | Win Rate (recent) | 25.0% |
-| Open positions | 5 / 6 |
+| Open positions | 6 / 6 |
 
-## Open Positions (5)
+## Open Positions (6)
 | Pair | Side | Opened | Entry Price |
 |------|------|--------|-------------|
 | APE/USDT:USDT | SHORT | 2026-12-21 17:48 | 0.048750 |
@@ -18,6 +18,7 @@
 | DOT/USDT:USDT | SHORT | 2026-12-22 06:20 | 0.541000 |
 | AVAX/USDT:USDT | SHORT | 2026-12-22 06:20 | 5.663000 |
 | LDO/USDT:USDT | SHORT | 2026-12-22 06:20 | 0.197700 |
+| MANA/USDT:USDT | SHORT | 2026-12-22 16:00 | 0.045600 |
 
 ## Closed Trades ล่าสุด (20 รายการ)
 | Pair | Side | P&L% | P&L USDT | Exit |
