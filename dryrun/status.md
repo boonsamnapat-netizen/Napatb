@@ -1,28 +1,27 @@
 # DC55v24 Dry-Run Status
 
-**อัปเดต:** 2026-12-22 16:08 UTC
+**อัปเดต:** 2026-12-22 21:45 UTC
 
 ## ภาพรวม
 | ตัวชี้วัด | ค่า |
 |---|---|
-| Closed trades | 112 |
-| Total P&L | -1517.77 USDT |
-| Win Rate (recent) | 25.0% |
-| Open positions | 6 / 6 |
+| Closed trades | 118 |
+| Total P&L | -1742.32 USDT |
+| Win Rate (recent) | 10.0% |
+| Open positions | 0 / 6 |
 
-## Open Positions (6)
-| Pair | Side | Opened | Entry Price |
-|------|------|--------|-------------|
-| APE/USDT:USDT | SHORT | 2026-12-21 17:48 | 0.048750 |
-| SAND/USDT:USDT | SHORT | 2026-12-21 17:48 | 0.027600 |
-| DOT/USDT:USDT | SHORT | 2026-12-22 06:20 | 0.541000 |
-| AVAX/USDT:USDT | SHORT | 2026-12-22 06:20 | 5.663000 |
-| LDO/USDT:USDT | SHORT | 2026-12-22 06:20 | 0.197700 |
-| MANA/USDT:USDT | SHORT | 2026-12-22 16:00 | 0.045600 |
+## Open Positions (0)
+*ไม่มี open position*
 
 ## Closed Trades ล่าสุด (20 รายการ)
 | Pair | Side | P&L% | P&L USDT | Exit |
 |------|------|------|----------|------|
+| SAND/USDT:USDT | SHORT | -2.39% | -48.28 | trailing_stop_loss |
+| LDO/USDT:USDT | SHORT | -2.49% | -0.00 | trailing_stop_loss |
+| MANA/USDT:USDT | SHORT | -3.25% | -74.28 | trailing_stop_loss |
+| AVAX/USDT:USDT | SHORT | -1.91% | -3.94 | trailing_stop_loss |
+| DOT/USDT:USDT | SHORT | -2.27% | -47.63 | trailing_stop_loss |
+| APE/USDT:USDT | SHORT | -3.03% | -50.42 | trailing_stop_loss |
 | BCH/USDT:USDT | SHORT | -2.47% | -44.60 | trailing_stop_loss |
 | BTC/USDT:USDT | SHORT | -3.08% | -61.59 | exit_signal |
 | 1INCH/USDT:USDT | SHORT | -4.29% | -44.49 | trailing_stop_loss |
@@ -37,9 +36,3 @@
 | GRT/USDT:USDT | SHORT | +19.24% | +234.68 | exit_signal |
 | BNB/USDT:USDT | SHORT | -7.58% | -43.82 | trailing_stop_loss |
 | SOL/USDT:USDT | SHORT | -13.29% | -0.51 | trailing_stop_loss |
-| DOGE/USDT:USDT | SHORT | -9.07% | -0.04 | trailing_stop_loss |
-| BTC/USDT:USDT | SHORT | -8.63% | -55.31 | trailing_stop_loss |
-| ETH/USDT:USDT | SHORT | -6.36% | -39.30 | trailing_stop_loss |
-| ADA/USDT:USDT | SHORT | +17.59% | +194.45 | exit_signal |
-| APE/USDT:USDT | SHORT | +32.55% | +328.47 | exit_signal |
-| DOGE/USDT:USDT | SHORT | +20.11% | +292.73 | exit_signal |
