@@ -7,8 +7,8 @@
 ┏━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┓
 ┃ Metric                                 ┃ Value                                     ┃
 ┡━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━┩
-│ Backtesting from                       │ 2026-10-25 00:00:00                       │
-│ Backtesting to                         │ 2026-12-24 00:00:00                       │
+│ Backtesting from                       │ 2026-10-26 00:00:00                       │
+│ Backtesting to                         │ 2026-12-25 00:00:00                       │
 │ Trading Mode                           │ Isolated Futures                          │
 │ Max open trades                        │ 6                                         │
 │                                        │                                           │
@@ -26,7 +26,7 @@
 │ Expectancy (Ratio)                     │ -17.84 (-0.45)                            │
 │ Avg. daily profit                      │ -23.49 USDT                               │
 │ Avg. stake amount                      │ 2076.495 USDT                             │
-│ Market change                          │ -40.98%                                   │
+│ Market change                          │ -38.25%                                   │
 │ Total trade volume                     │ 328079.767 USDT                           │
 │                                        │                                           │
 │ Long / Short trades                    │ 16 / 63                                   │
@@ -57,28 +57,28 @@
 │                                        │                                           │
 │ Wallet based Metrics                   │                                           │
 │ Min/Max balance (wallet balance)       │ 8469.391 USDT / 10000 USDT                │
-│ Min/Max balance dates (wallet balance) │ 2026-12-06 13:00:00 / 2026-10-25 01:00:00 │
+│ Min/Max balance dates (wallet balance) │ 2026-12-06 13:00:00 / 2026-10-26 01:00:00 │
 │ Max % of account underwater (balance)  │ 15.31%                                    │
 │ Absolute drawdown (wallet balance)     │ 1530.609 USDT (15.31%)                    │
-│ Drawdown duration                      │ 42 days 12:00:00                          │
+│ Drawdown duration                      │ 41 days 12:00:00                          │
 │ Profit at drawdown start               │ 0 USDT                                    │
 │ Profit at drawdown end                 │ -1530.609 USDT                            │
-│ Drawdown start                         │ 2026-10-25 01:00:00                       │
+│ Drawdown start                         │ 2026-10-26 01:00:00                       │
 │ Drawdown end                           │ 2026-12-06 13:00:00                       │
-│ Sharpe (daily wallet balance)          │ -3.44                                     │
-│ Sortino (daily wallet balance)         │ -7.41                                     │
+│ Sharpe (daily wallet balance)          │ -3.32                                     │
+│ Sortino (daily wallet balance)         │ -7.11                                     │
 │ Calmar (daily wallet balance)          │ -29.82                                    │
 └────────────────────────────────────────┴───────────────────────────────────────────┘
 
-Backtested 2026-10-25 00:00:00 -> 2026-12-24 00:00:00 | Max open trades : 6
+Backtested 2026-10-26 00:00:00 -> 2026-12-25 00:00:00 | Max open trades : 6
                                                            STRATEGY SUMMARY                                                            
 ┏━━━━━━━━━━┳━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━━┳━━━━━━━━━━━━━━━━━━━━━━━┓
 ┃ Strategy ┃ Trades ┃ Avg Profit % ┃ Tot Profit USDT ┃ Tot Profit % ┃   Avg Duration ┃  Win  Draw  Loss  Win% ┃              Drawdown ┃
 ┡━━━━━━━━━━╇━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━━╇━━━━━━━━━━━━━━━━━━━━━━━┩
 │  DC55v35 │     79 │        -0.90 │       -1409.401 │       -14.09 │ 1 day, 2:27:00 │    9     0    70  11.4 │ 1530.609 USDT  15.31% │
 └──────────┴────────┴──────────────┴─────────────────┴──────────────┴────────────────┴────────────────────────┴───────────────────────┘
-2026-12-24 13:10:12,611 - freqtrade.exchange.exchange - DEBUG - Exchange object destroyed, closing async loop
-2026-12-24 13:10:12,612 - freqtrade.exchange.exchange - DEBUG - Closing async ccxt session.
+2026-12-25 13:02:40,035 - freqtrade.exchange.exchange - DEBUG - Exchange object destroyed, closing async loop
+2026-12-25 13:02:40,035 - freqtrade.exchange.exchange - DEBUG - Closing async ccxt session.
 
 === trade/profit lines ===
 ┃ Enter Tag ┃ Entries ┃ Avg Profit % ┃ Tot Profit USDT ┃ Tot Profit % ┃   Avg Duration ┃  Win  Draw  Loss  Win% ┃
@@ -107,7 +107,7 @@ Backtested 2026-10-25 00:00:00 -> 2026-12-24 00:00:00 | Max open trades : 6
 │ Profit at drawdown end                 │ -1530.609 USDT                            │
 │ Profit at drawdown start               │ 0 USDT                                    │
 │ Profit at drawdown end                 │ -1530.609 USDT                            │
-Backtested 2026-10-25 00:00:00 -> 2026-12-24 00:00:00 | Max open trades : 6
+Backtested 2026-10-26 00:00:00 -> 2026-12-25 00:00:00 | Max open trades : 6
 ┃ Strategy ┃ Trades ┃ Avg Profit % ┃ Tot Profit USDT ┃ Tot Profit % ┃   Avg Duration ┃  Win  Draw  Loss  Win% ┃              Drawdown ┃
-2026-12-24 13:10:12,611 - freqtrade.exchange.exchange - DEBUG - Exchange object destroyed, closing async loop
-2026-12-24 13:10:12,612 - freqtrade.exchange.exchange - DEBUG - Closing async ccxt session.
+2026-12-25 13:02:40,035 - freqtrade.exchange.exchange - DEBUG - Exchange object destroyed, closing async loop
+2026-12-25 13:02:40,035 - freqtrade.exchange.exchange - DEBUG - Closing async ccxt session.
