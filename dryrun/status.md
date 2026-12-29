@@ -1,6 +1,6 @@
 # DC55v24 Dry-Run Status
 
-**อัปเดต:** 2026-12-29 07:11 UTC
+**อัปเดต:** 2026-12-29 16:47 UTC
 
 ## ภาพรวม
 | ตัวชี้วัด | ค่า |
@@ -8,10 +8,12 @@
 | Closed trades | 118 |
 | Total P&L | -1742.32 USDT |
 | Win Rate (recent) | 10.0% |
-| Open positions | 0 / 6 |
+| Open positions | 1 / 6 |
 
-## Open Positions (0)
-*ไม่มี open position*
+## Open Positions (1)
+| Pair | Side | Opened | Entry Price |
+|------|------|--------|-------------|
+| XRP/USDT:USDT | SHORT | 2026-12-29 16:24 | 0.749800 |
 
 ## Closed Trades ล่าสุด (20 รายการ)
 | Pair | Side | P&L% | P&L USDT | Exit |
