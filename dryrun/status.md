@@ -1,27 +1,27 @@
 # DC55v24 Dry-Run Status
 
-**อัปเดต:** 2027-01-02 15:39 UTC
+**อัปเดต:** 2027-01-02 21:02 UTC
 
 ## ภาพรวม
 | ตัวชี้วัด | ค่า |
 |---|---|
-| Closed trades | 121 |
-| Total P&L | -1902.43 USDT |
-| Win Rate (recent) | 5.0% |
-| Open positions | 5 / 6 |
+| Closed trades | 122 |
+| Total P&L | -1941.10 USDT |
+| Win Rate (recent) | 0.0% |
+| Open positions | 4 / 6 |
 
-## Open Positions (5)
+## Open Positions (4)
 | Pair | Side | Opened | Entry Price |
 |------|------|--------|-------------|
 | DOT/USDT:USDT | SHORT | 2027-01-02 06:00 | 0.494900 |
 | LDO/USDT:USDT | SHORT | 2027-01-02 06:00 | 0.204600 |
 | APE/USDT:USDT | SHORT | 2027-01-02 06:00 | 0.044340 |
-| TRX/USDT:USDT | SHORT | 2027-01-02 06:00 | 0.281640 |
 | MANA/USDT:USDT | SHORT | 2027-01-02 06:00 | 0.040330 |
 
 ## Closed Trades ล่าสุด (20 รายการ)
 | Pair | Side | P&L% | P&L USDT | Exit |
 |------|------|------|----------|------|
+| TRX/USDT:USDT | SHORT | -1.06% | -38.67 | trailing_stop_loss |
 | PEPE/USDT:USDT | LONG | -2.33% | -51.53 | trailing_stop_loss |
 | XRP/USDT:USDT | SHORT | -2.33% | -59.19 | exit_signal |
 | MANA/USDT:USDT | SHORT | -3.67% | -49.39 | trailing_stop_loss |
@@ -41,4 +41,3 @@
 | SOL/USDT:USDT | SHORT | -2.66% | -46.39 | trailing_stop_loss |
 | AXS/USDT:USDT | SHORT | -2.29% | -45.71 | trailing_stop_loss |
 | BCH/USDT:USDT | SHORT | -4.00% | -83.96 | trailing_stop_loss |
-| TRX/USDT:USDT | SHORT | +9.85% | +569.14 | exit_signal |
